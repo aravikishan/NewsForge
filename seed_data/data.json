@@ -1,0 +1,179 @@
+{
+  "authors": [
+    {
+      "name": "Priya Sharma",
+      "email": "priya.sharma@newsforge.demo",
+      "bio": "Senior correspondent covering national politics and policy analysis with over 12 years of journalism experience.",
+      "role": "senior_editor"
+    },
+    {
+      "name": "Rajesh Kumar",
+      "email": "rajesh.kumar@newsforge.demo",
+      "bio": "Technology editor specializing in startups, AI, and digital transformation.",
+      "role": "editor"
+    },
+    {
+      "name": "Ananya Desai",
+      "email": "ananya.desai@newsforge.demo",
+      "bio": "Health and science reporter with a background in molecular biology.",
+      "role": "reporter"
+    },
+    {
+      "name": "Vikram Mehta",
+      "email": "vikram.mehta@newsforge.demo",
+      "bio": "Sports journalist covering cricket, football, and athletics.",
+      "role": "reporter"
+    },
+    {
+      "name": "Sneha Reddy",
+      "email": "sneha.reddy@newsforge.demo",
+      "bio": "Business and finance reporter tracking markets, banking, and economic policy.",
+      "role": "contributor"
+    }
+  ],
+  "categories": [
+    {
+      "name": "National",
+      "description": "News from across the nation covering politics, policy, and governance."
+    },
+    {
+      "name": "Technology",
+      "description": "Technology news, startups, AI, and digital innovation."
+    },
+    {
+      "name": "Health",
+      "description": "Health news, medical research, and public health updates."
+    },
+    {
+      "name": "Sports",
+      "description": "Sports coverage including cricket, football, and athletics."
+    },
+    {
+      "name": "Business",
+      "description": "Business news, market analysis, and economic updates."
+    },
+    {
+      "name": "Entertainment",
+      "description": "Film, music, art, and cultural events coverage."
+    },
+    {
+      "name": "Opinion",
+      "description": "Editorials, op-eds, and expert commentary."
+    }
+  ],
+  "tags": [
+    "Breaking News",
+    "Analysis",
+    "Interview",
+    "Investigation",
+    "Feature",
+    "Elections",
+    "Budget",
+    "Startup",
+    "AI",
+    "Healthcare",
+    "Cricket",
+    "Markets",
+    "Policy",
+    "Climate",
+    "Education"
+  ],
+  "articles": [
+    {
+      "title": "Union Budget 2024 Highlights Key Infrastructure Investments",
+      "body": "The Finance Minister presented the Union Budget for 2024-25 with a strong focus on infrastructure development and digital economy. The budget allocates significant funding for highway construction, railway modernization, and smart city projects across the nation. Key highlights include a 30% increase in capital expenditure for infrastructure, new incentives for green energy adoption, and expanded digital payment infrastructure. The government also announced reforms in the taxation system aimed at simplifying compliance for small businesses and startups. Industry leaders have largely welcomed the budget, calling it forward-looking and growth-oriented. The opposition, however, has raised concerns about fiscal deficit targets and the impact on social welfare spending. Economists note that the focus on infrastructure could create a multiplier effect, generating employment and boosting economic growth in the medium term. The budget also introduces new measures for skill development and digital literacy programs.",
+      "excerpt": "Finance Minister unveils growth-oriented budget with major infrastructure push.",
+      "meta_description": "Union Budget 2024 analysis: infrastructure investments, tax reforms, and economic growth measures explained in detail.",
+      "featured_image_url": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=800",
+      "status": "published",
+      "category": "National",
+      "author": "Priya Sharma",
+      "tags": ["Breaking News", "Budget", "Analysis", "Policy"],
+      "view_count": 2450
+    },
+    {
+      "title": "Indian Startup Ecosystem Crosses 100 Unicorn Milestone",
+      "body": "India's startup ecosystem has achieved a historic milestone with over 100 companies reaching unicorn status, cementing the country's position as the third-largest startup ecosystem globally. The latest entrants include companies in fintech, healthtech, and enterprise SaaS sectors. This growth has been fueled by increasing digital adoption, a large talent pool, and supportive government policies like Startup India. Venture capital funding, while moderating from 2021 peaks, remains robust with a focus on profitability and sustainable growth models. Notable trends include the rise of AI-first startups, deep tech companies, and platforms serving tier-2 and tier-3 cities. Industry observers note that Indian startups are increasingly solving uniquely Indian problems while building globally scalable solutions. The ecosystem continues to mature with more IPOs, strategic acquisitions, and cross-border expansion by Indian startups.",
+      "excerpt": "India becomes the third-largest startup ecosystem with over 100 unicorns.",
+      "meta_description": "Indian startup ecosystem milestone: over 100 unicorns across fintech, healthtech, and SaaS sectors driving innovation.",
+      "featured_image_url": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=800",
+      "status": "published",
+      "category": "Technology",
+      "author": "Rajesh Kumar",
+      "tags": ["Startup", "Analysis", "Feature"],
+      "view_count": 1820
+    },
+    {
+      "title": "New Study Reveals Breakthrough in Dengue Vaccine Development",
+      "body": "Researchers at a leading Indian medical institute have announced promising results from Phase 3 clinical trials of a new dengue vaccine candidate. The vaccine showed 89% efficacy against all four dengue serotypes in a trial involving over 15,000 participants across multiple states. The breakthrough comes at a critical time as dengue cases have been rising in urban areas due to rapid urbanization and climate change. The research team reported minimal side effects and strong immune response across all age groups tested. If approved by regulatory authorities, this could be the most effective dengue vaccine available globally. Public health experts have hailed the development as a potential game-changer for tropical disease prevention. The institute is now working with pharmaceutical partners to scale up manufacturing and ensure affordable access across developing nations.",
+      "excerpt": "Indian researchers achieve breakthrough with 89% effective dengue vaccine.",
+      "meta_description": "Dengue vaccine breakthrough: Phase 3 trial shows 89% efficacy across all serotypes. Potential game-changer for public health.",
+      "featured_image_url": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800",
+      "status": "published",
+      "category": "Health",
+      "author": "Ananya Desai",
+      "tags": ["Healthcare", "Breaking News", "Feature"],
+      "view_count": 1340
+    },
+    {
+      "title": "Cricket World Cup Preparations Enter Final Phase",
+      "body": "The preparations for the upcoming Cricket World Cup have entered their final phase with host cities completing stadium upgrades and infrastructure improvements. The tournament, which will feature 10 teams competing across 8 venues, is expected to draw millions of spectators and billions of television viewers worldwide. Team India has announced a 20-member preliminary squad with a mix of experienced campaigners and exciting young talent. The coaching staff has emphasized adaptability and aggressive cricket as key strategic pillars. Practice matches and conditioning camps are underway across multiple training centers. Ticket sales have exceeded expectations with several high-profile matches already sold out. The BCCI has invested heavily in pitch preparation and ground facilities to ensure world-class playing conditions throughout the tournament.",
+      "excerpt": "Stadium upgrades and squad preparations in full swing for Cricket World Cup.",
+      "meta_description": "Cricket World Cup preparations update: stadium upgrades, team selection, and ticket sales for the upcoming tournament.",
+      "featured_image_url": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=800",
+      "status": "published",
+      "category": "Sports",
+      "author": "Vikram Mehta",
+      "tags": ["Cricket", "Feature"],
+      "view_count": 3100
+    },
+    {
+      "title": "RBI Maintains Repo Rate Amid Global Economic Uncertainty",
+      "body": "The Reserve Bank of India has decided to maintain the repo rate at 6.5% in its latest monetary policy review, citing the need to balance growth and inflation objectives amid global economic uncertainty. The central bank noted that while domestic inflation has moderated, global supply chain disruptions and geopolitical tensions continue to pose upside risks. GDP growth projections for the current fiscal year have been revised slightly upward to 7.2%, reflecting strong domestic demand and improving manufacturing activity. The RBI Governor emphasized the importance of financial stability and announced new measures to strengthen the digital payments ecosystem. Analysts have described the decision as prudent, noting that maintaining status quo provides flexibility to respond to evolving global conditions.",
+      "excerpt": "RBI holds repo rate steady at 6.5% while revising growth forecast upward.",
+      "meta_description": "RBI monetary policy review: repo rate unchanged at 6.5%, GDP growth forecast revised to 7.2% amid global uncertainty.",
+      "featured_image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800",
+      "status": "published",
+      "category": "Business",
+      "author": "Sneha Reddy",
+      "tags": ["Markets", "Policy", "Analysis"],
+      "view_count": 980
+    },
+    {
+      "title": "AI-Powered CMS Platforms Transforming Digital Newsrooms",
+      "body": "Artificial intelligence is revolutionizing how newsrooms operate, from automated content tagging and SEO optimization to real-time audience analytics and personalized content recommendations. Leading media organizations are adopting AI-powered content management systems that can analyze reader engagement patterns, suggest optimal publishing times, and even generate preliminary drafts for routine news stories. The technology is particularly impactful for regional language media, where AI translation and transliteration tools are enabling broader content distribution. However, industry experts caution that AI should augment, not replace, human editorial judgment. The ethical implications of AI in journalism, including concerns about bias, accuracy, and accountability, continue to be debated across the media industry.",
+      "excerpt": "How AI is transforming content management and editorial operations in newsrooms.",
+      "meta_description": "AI in journalism: how artificial intelligence CMS platforms are transforming digital newsrooms and content operations.",
+      "featured_image_url": "https://images.unsplash.com/photo-1504711434969-e33886168d9c?w=800",
+      "status": "in_review",
+      "category": "Technology",
+      "author": "Rajesh Kumar",
+      "tags": ["AI", "Feature", "Analysis"],
+      "view_count": 560
+    },
+    {
+      "title": "Draft: Climate Change Impact on Agricultural Patterns in South Asia",
+      "body": "This article examines the shifting agricultural patterns in South Asia driven by climate change, including changes in monsoon timing, increased frequency of extreme weather events, and their effects on crop yields and food security. Initial research suggests significant regional variations in impact.",
+      "excerpt": "Examining climate change effects on South Asian agriculture.",
+      "meta_description": "Climate change and agriculture in South Asia: research on monsoon patterns and crop yield impacts.",
+      "featured_image_url": "",
+      "status": "draft",
+      "category": "National",
+      "author": "Priya Sharma",
+      "tags": ["Climate", "Analysis"],
+      "view_count": 0
+    },
+    {
+      "title": "Exclusive Interview with Education Minister on New National Policy",
+      "body": "In an exclusive interview with NewsForge, the Education Minister discussed the implementation roadmap for the New Education Policy, emphasizing the shift toward skill-based learning, multilingual education, and integration of technology in classrooms. The minister outlined plans for teacher training programs, curriculum modernization, and the establishment of new centers of excellence in emerging technologies. The policy aims to increase the gross enrollment ratio in higher education to 50% by 2035. Key reforms include flexible degree programs, credit transfer systems, and recognition of vocational training alongside academic qualifications.",
+      "excerpt": "Education Minister outlines NEP implementation roadmap in exclusive interview.",
+      "meta_description": "Exclusive: Education Minister discusses New Education Policy implementation, skill-based learning, and technology integration.",
+      "featured_image_url": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800",
+      "status": "published",
+      "category": "National",
+      "author": "Priya Sharma",
+      "tags": ["Interview", "Education", "Policy"],
+      "view_count": 1560
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NewsForge - Digital Publishing CMS</title>
+    <link rel="stylesheet" href="/static/css/app.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <!-- Sidebar navigation -->
+        <nav id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <h1 class="logo">News<span>Forge</span></h1>
+                <p class="logo-tagline">Digital Publishing CMS</p>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#/" class="nav-link active" data-route="dashboard">
+                    <span class="nav-icon">&#9783;</span> Dashboard</a></li>
+                <li><a href="#/articles" class="nav-link" data-route="articles">
+                    <span class="nav-icon">&#9998;</span> Articles</a></li>
+                <li><a href="#/editor" class="nav-link" data-route="editor">
+                    <span class="nav-icon">&#43;</span> New Article</a></li>
+                <li><a href="#/categories" class="nav-link" data-route="categories">
+                    <span class="nav-icon">&#9776;</span> Categories</a></li>
+            </ul>
+            <div class="sidebar-footer">
+                <div class="search-box">
+                    <input type="text" id="global-search" placeholder="Search articles..." />
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main content area -->
+        <main id="main-content" class="main-content">
+            <div id="view-container" class="view-container">
+                <!-- Views rendered here by JS router -->
+            </div>
+        </main>
+    </div>
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

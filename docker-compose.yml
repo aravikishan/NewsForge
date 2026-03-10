@@ -1,0 +1,23 @@
+version: "3.8"
+
+services:
+  newsforge:
+    build: .
+    container_name: newsforge
+    ports:
+      - "8014:8014"
+    environment:
+      - NEWSFORGE_PORT=8014
+      - NEWSFORGE_DEBUG=false
+    volumes:
+      - newsforge_data:/app/instance
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8014/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+volumes:
+  newsforge_data:
